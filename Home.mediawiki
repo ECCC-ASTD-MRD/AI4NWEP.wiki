@@ -8,7 +8,7 @@ Welcome to the AI4NWEP wiki, a collaborative project on the exploitation of AI t
 * The National Oceanic and Atmospheric Administration (NOAA)
 
 Catalogues:
-* [[ AI models | Open source AI models]]
+* [[ AI models | AI models]]
 * [[ data training repositories | Open data repositories useful for training AI algorithms]]
  
 
