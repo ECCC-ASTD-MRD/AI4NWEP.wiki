@@ -1,0 +1,15 @@
+Welcome to the AI4NWEP wiki, a collaborative project on the exploitation of AI to improve weather and environmental predictions gathering these institutions:
+
+* Deutscher Wetterdienst (DWD)
+* Environment and Climate Change Canada (ECCC)
+* The European Center for Medium-Range Weather Forecasts (ECMWF)
+* EUMETSAT
+* Météo-France
+* The National Oceanic and Atmospheric Administration (NOAA)
+
+Catalogues:
+* [[ AI models | Open source AI models]]
+* [[ data training repositories | Open data repositories potentially useful for training AI algorithms]]
+ 
+
+
