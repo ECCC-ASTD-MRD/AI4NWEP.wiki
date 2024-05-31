@@ -1,0 +1,12 @@
+A list of open-source AI models (also called data-driven models) developed by public organizations and private companies
+
+== Public Sector ==
+* ECCC
+** [[The Weather Factory]]
+** [[GraphCast-ECCC]]
+
+== Private Sector ==
+* Google-Deepmind
+** [https://github.com/google-deepmind/graphcast GraphCast]
+* Google-Research
+** [https://github.com/google-research/neuralgcm NeuralGCM]
