@@ -1,0 +1,11 @@
+== 13 June 2024 ==
+* Topic: Concrete ideas to foster collaboration on AI-based modelling and forecasting
+* Presentations: To Come
+== 16 May 2024 ==
+* Topic: Between centers collaboration on AI-based modelling and forecasting
+* [https://swiftbrowser.dkrz.de/tcl_objects/2025-05-16T08:41:40Z/r_037e2d99b8a5e83fc06dfe40a90fba4530274bbb/w_13b83d2f6ee1a7a4aead40ad1c94566f78e6e7b6/dkrz_f7fbd761-a932-4a1e-918b-e3c32450893d/NWEP_meetings/11/2024-05-16/ Presentations]
+== 11 April 2024 ==
+* Topic: AI-based modelling and forecasting, ranging from pure AI approaches to NWEP + AI hybridisations
+* [https://swiftbrowser.dkrz.de/tcl_objects/2025-04-17T09:01:23Z/r_e701f103531f81f67bfe2fdfe41822b7306de163/w_1d0b1ecb11d587a0fcb0282047874bedb3123fae/dkrz_f7fbd761-a932-4a1e-918b-e3c32450893d/NWEP_meetings/11/2024-04-11/ Presentations]
+== 19 March 2024 ==
+* meet-and-greet
