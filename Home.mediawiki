@@ -7,11 +7,7 @@ Welcome to the AI4NWEP wiki, a collaborative project on the exploitation of AI t
 * Météo-France
 * The National Oceanic and Atmospheric Administration (NOAA)
 
-Our meetings
-* [[meeting/13 June 2024 | 13 June 2024]]
-* [[meeting/16 May 2024 | 16 May 2024]]
-* [[meeting/11 April 2024 | 11 April 2024]]
-* 19 March 2024 (meet-and-greet)
+[[meetings | Our meetings]]
 
 Catalogues:
 * [[ AI models | AI models]]
