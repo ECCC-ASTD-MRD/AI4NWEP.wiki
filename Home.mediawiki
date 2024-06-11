@@ -9,6 +9,7 @@ Welcome to the AI4NWEP wiki, a collaborative project on the exploitation of AI t
 
 [[meetings | Our meetings]]
 
+
 Catalogues:
 * [[ AI models | AI models]]
 * [[ data training repositories | Open data repositories useful for training AI algorithms]]
